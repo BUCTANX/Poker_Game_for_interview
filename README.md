@@ -4,9 +4,7 @@
 本项目用于演示 C++ 游戏开发基础、面向对象设计模式 (MVC) 以及内存管理能力。
 
 ## 📺 项目演示 (Screenshots)
-
-*(建议在这里放一张游戏运行的截图，你可以把截图放在项目根目录，命名为 screenshot.png)*
-![Game Screenshot](screenshot.png)
+见视频
 
 ## 🛠️ 技术栈 (Tech Stack)
 
