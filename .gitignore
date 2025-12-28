@@ -1,6 +1,31 @@
+# ===== Visual Studio =====
 .vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ===== C++ / MSVC =====
+*.pch
 *.ipch
-*.sdf
-*.db
-proj.win32/Debug.win32/
-proj.win32/Release.win32/
+*.pdb
+*.obj
+*.ilk
+*.idb
+
+# ===== Build output =====
+Debug/
+Release/
+Debug.win32/
+Release.win32/
+bin/
+build/
+out/
+
+# ===== Cocos2d-x =====
+cocos2d/cocos/2d/Debug.win32/
+cocos2d/cocos/2d/Release.win32/
+
+# ===== IDE =====
+.vscode/
+.idea/
